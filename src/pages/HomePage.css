@@ -1,0 +1,176 @@
+.bb-promo-strip {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+  padding-top: 24px;
+}
+
+.bb-promo-pill {
+  height: 54px;
+  border-radius: 10px;
+  background: #eeeeee;
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 800;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+  padding: 6px 10px;
+  transition: transform 0.14s ease;
+}
+
+.bb-promo-pill:hover {
+  transform: translateY(-2px);
+}
+
+.bb-promo-pill--navy {
+  background: #14122d;
+  color: #ffffff;
+  font-size: 14px;
+  gap: 8px;
+}
+
+.bb-neupass-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #ff5e8a 0%, #8344ff 100%);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.bb-promo-pill--olive {
+  background: #4a6b16;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.bb-home-section {
+  padding-top: 38px;
+}
+
+.bb-prod-row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc(25% - 13.5px);
+  gap: 18px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.bb-prod-slide {
+  min-width: 0;
+}
+
+.bb-offers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.bb-offer-tile {
+  border-radius: 12px;
+  padding: 20px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 136px;
+  justify-content: center;
+}
+
+.bb-offer-tile--red {
+  background: linear-gradient(135deg, #f47b1e 0%, #c85a08 100%);
+}
+.bb-offer-tile--green {
+  background: linear-gradient(135deg, #1b7a2b 0%, #0b5d1e 100%);
+}
+.bb-offer-tile--amber {
+  background: linear-gradient(135deg, #52a81d 0%, #2d6e09 100%);
+}
+.bb-offer-tile--blue {
+  background: linear-gradient(135deg, #0b5d1e 0%, #073d13 100%);
+}
+
+.bb-offer-tile__tag {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  opacity: 0.88;
+}
+
+.bb-offer-tile strong {
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.bb-offer-tile span:last-child {
+  font-size: 13px;
+  opacity: 0.92;
+}
+
+.bb-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.bb-cat-card {
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.bb-cat-card__img {
+  height: 145px;
+  background: var(--bg-subtle);
+}
+
+.bb-cat-card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bb-cat-card span {
+  padding: 12px 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+@media (max-width: 1024px) {
+  .bb-promo-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .bb-prod-row {
+    grid-auto-columns: calc(50% - 9px);
+  }
+  .bb-offers-grid,
+  .bb-cat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .bb-promo-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .bb-prod-row {
+    grid-auto-columns: 82%;
+  }
+  .bb-offers-grid,
+  .bb-cat-grid {
+    grid-template-columns: 1fr;
+  }
+}

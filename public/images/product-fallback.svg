@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="360" viewBox="0 0 400 360" fill="none">
+  <rect width="400" height="360" fill="#F4F6F4"/>
+  <circle cx="200" cy="155" r="56" fill="#EEF8EA" stroke="#1B7A2B" stroke-width="3"/>
+  <path d="M174 146H226L220 180H180L174 146Z" stroke="#1B7A2B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M188 146C188 138 193 132 200 132C207 132 212 138 212 146" stroke="#F47B1E" stroke-width="3" stroke-linecap="round"/>
+  <text x="200" y="242" text-anchor="middle" fill="#1B7A2B" font-family="sans-serif" font-size="18" font-weight="700">DK Market</text>
+  <text x="200" y="266" text-anchor="middle" fill="#667569" font-family="sans-serif" font-size="13">Fresh Products. Better Prices.</text>
+</svg>

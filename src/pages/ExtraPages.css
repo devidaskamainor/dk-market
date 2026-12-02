@@ -1,0 +1,145 @@
+.bb-extra-main {
+  padding-top: 28px;
+  min-height: 55vh;
+}
+
+.bb-search-page-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 46px;
+  border: 1px solid var(--border-medium);
+  border-radius: 8px;
+  padding: 0 14px;
+  margin-bottom: 14px;
+  color: var(--bb-green);
+}
+
+.bb-search-controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.bb-search-controls select {
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--border-medium);
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.bb-search-page-bar input {
+  flex: 1;
+  border: 0;
+  outline: none;
+  font-size: 14.5px;
+}
+
+.bb-extra-title {
+  margin: 0 0 20px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.bb-extra-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.bb-smart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.bb-smart-header h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+}
+
+.bb-smart-header p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.bb-help-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 28px;
+}
+
+.bb-faq-item {
+  border-bottom: 1px solid var(--border-light);
+  padding: 14px 0;
+}
+
+.bb-faq-item button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.bb-faq-item p {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.bb-help-card {
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  padding: 20px;
+  background: #fafafa;
+}
+
+.bb-help-card h3 {
+  margin: 0 0 14px;
+}
+
+.bb-help-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bb-help-form textarea {
+  border: 1px solid var(--border-medium);
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.bb-help-ok {
+  color: var(--bb-green-dark);
+  font-weight: 700;
+}
+
+@media (max-width: 960px) {
+  .bb-extra-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .bb-help-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .bb-extra-grid {
+    grid-template-columns: 1fr;
+  }
+}

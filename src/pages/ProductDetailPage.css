@@ -1,0 +1,253 @@
+.bb-pd-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 36px;
+  padding-top: 12px;
+}
+
+.bb-pd-media {
+  position: relative;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fafafa;
+  aspect-ratio: 1;
+}
+
+.bb-pd-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bb-pd-diet {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+}
+
+.bb-pd-brand {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-decoration: underline;
+}
+
+.bb-pd-info h1 {
+  margin: 6px 0 12px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.bb-pd-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.bb-pd-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--bb-green-soft);
+  color: var(--bb-green-dark);
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.bb-pd-rcount {
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.bb-pd-price-box {
+  padding: 14px 0;
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.bb-pd-mrp {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.bb-pd-mrp span {
+  text-decoration: line-through;
+}
+
+.bb-pd-price {
+  margin-top: 4px;
+  font-size: 18px;
+}
+
+.bb-pd-price strong {
+  font-size: 22px;
+}
+
+.bb-pd-save {
+  margin-top: 4px;
+  font-size: 12.5px;
+  color: var(--bb-green-dark);
+}
+
+.bb-pd-packs {
+  margin-top: 18px;
+}
+
+.bb-pd-packs h3 {
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+
+.bb-pd-pack-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.bb-pd-pack-card {
+  border: 1px solid var(--border-medium);
+  border-radius: 8px;
+  padding: 10px 14px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.bb-pd-pack-card.is-active {
+  border-color: var(--bb-green);
+  background: var(--bb-green-soft);
+}
+
+.bb-pd-pack-card strong {
+  font-size: 13.5px;
+}
+
+.bb-pd-pack-card span {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.bb-pd-actions {
+  margin-top: 22px;
+  display: flex;
+  gap: 12px;
+}
+
+.bb-pd-add,
+.bb-pd-stepper {
+  flex: 1;
+  height: 46px;
+  border-radius: 8px;
+  background: var(--bb-red);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bb-pd-stepper {
+  justify-content: space-between;
+  padding: 0 16px;
+}
+
+.bb-pd-save-btn {
+  height: 46px;
+  padding: 0 18px;
+  border-radius: 8px;
+  border: 1px solid var(--border-medium);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.bb-pd-save-btn.is-saved {
+  border-color: var(--bb-red);
+  color: var(--bb-red);
+}
+
+.bb-pd-perks {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.bb-pd-perks div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bb-pd-tabs {
+  margin-top: 38px;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bb-pd-tab-head {
+  display: flex;
+  border-bottom: 1px solid var(--border-light);
+  background: #fafafa;
+}
+
+.bb-pd-tab-head button {
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.bb-pd-tab-head button.is-active {
+  color: var(--bb-green);
+  border-bottom: 2px solid var(--bb-green);
+  background: #ffffff;
+}
+
+.bb-pd-tab-body {
+  padding: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.bb-pd-tab-body p {
+  margin: 0;
+}
+
+.bb-pd-similar {
+  margin-top: 42px;
+}
+
+.bb-pd-similar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+@media (max-width: 900px) {
+  .bb-pd-grid {
+    grid-template-columns: 1fr;
+  }
+  .bb-pd-similar-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .bb-pd-similar-grid {
+    grid-template-columns: 1fr;
+  }
+}

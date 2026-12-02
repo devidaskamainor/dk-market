@@ -1,0 +1,246 @@
+.bb-basket-main {
+  padding-top: 28px;
+  min-height: 55vh;
+}
+
+.bb-basket-empty,
+.bb-basket-done {
+  max-width: 480px;
+  margin: 48px auto;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 48px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.bb-basket-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.bb-basket-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.bb-basket-head h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.bb-basket-saved-pill {
+  background: var(--bb-green-soft);
+  color: var(--bb-green-dark);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.bb-basket-list {
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bb-basket-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.bb-basket-row:last-child {
+  border-bottom: 0;
+}
+
+.bb-basket-row img {
+  width: 68px;
+  height: 68px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--border-light);
+}
+
+.bb-basket-row__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.bb-basket-row__brand {
+  display: block;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.bb-basket-row__name {
+  font-size: 14.5px;
+  font-weight: 700;
+}
+
+.bb-basket-row__price {
+  margin-top: 4px;
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.bb-basket-row__price span {
+  font-size: 12px;
+  color: var(--text-subtle);
+  text-decoration: line-through;
+}
+
+.bb-basket-stepper {
+  flex: none;
+  width: 96px;
+}
+
+.bb-basket-del {
+  color: var(--text-muted);
+  padding: 6px;
+}
+
+.bb-basket-del:hover {
+  color: var(--bb-red);
+}
+
+.bb-summary-card {
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  padding: 20px;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bb-summary-loc {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.bb-summary-loc strong {
+  display: block;
+  font-size: 14px;
+}
+
+.bb-summary-loc span {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.bb-summary-loc button {
+  color: var(--bb-green);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.bb-slot-box label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.bb-slot-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bb-slot-options button {
+  padding: 9px 12px;
+  border: 1px solid var(--border-medium);
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bb-slot-options button.is-active {
+  border-color: var(--bb-green);
+  background: var(--bb-green-soft);
+  color: var(--bb-green-dark);
+}
+
+.bb-coupon-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px dashed var(--border-medium);
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: #ffffff;
+}
+
+.bb-coupon-row input {
+  flex: 1;
+  border: 0;
+  outline: none;
+  font-size: 12.5px;
+}
+
+.bb-coupon-row button {
+  color: var(--bb-green);
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.bb-coupon-ok {
+  margin: -8px 0 0;
+  font-size: 12px;
+  color: var(--bb-green-dark);
+  font-weight: 700;
+}
+
+.bb-bill-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13.5px;
+}
+
+.bb-bill-rows > div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bb-bill-green {
+  color: var(--bb-green-dark);
+  font-weight: 700;
+}
+
+.bb-bill-total {
+  border-top: 1px solid var(--border-medium);
+  padding-top: 10px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.bb-checkout-btn {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .bb-basket-grid {
+    grid-template-columns: 1fr;
+  }
+}
